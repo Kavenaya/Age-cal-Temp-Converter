@@ -1,0 +1,14 @@
+.agebox{
+    width: 135px;
+    height: 20px;
+}
+.btn{
+    background-color: chocolate ;
+    color: whitesmoke;
+    border-radius: 5px;
+}
+:hover.btn{background-color: brown;}
+#temInput{
+   width: 135px;
+   height: 20px;   
+}

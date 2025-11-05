@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age calculator & Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index1.js"></script>
+    <script src="index2.js"></script>
+</head>
+<body>
+    <center>
+    <h2>AGE CALCULATOR</h2>
+    <h7>From Date:</h7>
+    <input class="agebox" type="date" id="fromDate"><br><br><br>
+    <h7>To Date:</h7>
+    <input class="agebox" type="date" id="toDate"><br><br><br>
+    <button class="btn" onclick="calculateAge()">Check Age</button><br><br>
+    <p id="ageResult"><br><br><hr>
+    <h2>TEMPERATURE CONVERTER</h2>
+    <label>Enter Temperature:</label><br>
+    <input type="number" id="tempInput" placeholder="Enter value"><br><br>
+    <label>From Unit:</label>
+    <select id="fromUnit">
+        <option value="celsius">Celsius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+    </select><br><br>
+    <label>To Unit:</label>
+    <select id="toUnit">
+        <option value="celsius">Celsius</option>
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="kelvin">Kelvin</option>
+    </select><br><br>
+    <button class="btn" onclick="convertTemperature()">Convert</button>
+    <p id="result"></p><br><br><hr>
+    </center>
+</body>
+</html>
